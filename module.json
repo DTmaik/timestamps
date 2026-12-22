@@ -1,0 +1,19 @@
+{
+    "name": "timestamps",
+    "author": "DTmaik",
+    "description": "Shows the time in front of every chat message.",
+    "version": "1.2",
+    "options": {
+        "cliName": "Timestamps",
+        "guiName": "Timestamps",
+        "settingsVersion": 3,
+        "settingsFile": "config.json",
+        "settingsMigrator": "settings_migrator.js",
+        "reloadable": true
+    },
+    "servers": [
+        "https://raw.githubusercontent.com/DTmaik/timestamps/main/"
+    ],
+    "supportUrl": "https://github.com/DTmaik/timestamps/issues",
+    "disableAutoUpdate": false
+}
