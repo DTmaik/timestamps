@@ -1,5 +1,7 @@
 # Timestamps
 
+A TERA Toolbox mod for Classic TERA.
+
 Shows the time in front of every chat message: `[Name]: [21:34] hi`
 
 ## Commands
